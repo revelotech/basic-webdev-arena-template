@@ -52,6 +52,23 @@ npx serve .
 └── README.md
 ```
 
+## Task Workflow
+
+When recording a model-generated implementation for a task:
+
+- Create a dedicated branch for the generated state.
+- Create a second branch from it for the rewrite/refactor work.
+- The commit that records the generated state must include the task UUID and the full prompt in the commit body.
+
+Example:
+
+```text
+chore: record model-generated app for task 72139eba
+
+Task UUID: 72139eba-2e07-4613-9b43-328934e348f8
+Prompt: Make a product that lets users create and share inspirational quote cards with customizable backgrounds and fonts to express their thoughts visually.
+```
+
 ## Adding Libraries
 
 Since this project uses vanilla JS without npm, include libraries via CDN links directly in `index.html`:
